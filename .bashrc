@@ -20,14 +20,14 @@ alias hyprcfg='nvim ~/.config/hypr/hyprland.conf'
 alias waybarcfg='nvim ~/.config/waybar/config.jsonc'
 alias nvimcfg='nvim ~/.config/nvim/init.vim'
 alias nv=nvim
-alias logout="hyprctl dispatch exit"
+alias logout="hyprctl dispatch 'hl.dsp.exit()'"
 
 alias uni="cd ~/Documents/Uni/Spring\ 2025"
 
 # Load Pywal colors
-if [ -f "$HOME/.cache/wal/sequences" ]; then
-    cat "$HOME/.cache/wal/sequences"
-fi
+# if [ -f "$HOME/.cache/wal/sequences" ]; then
+    # cat "$HOME/.cache/wal/sequences"
+# fi
 
 # cargo
 . "$HOME/.cargo/env"
@@ -37,12 +37,14 @@ export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
 export JAVA_HOME=/usr/lib/jvm/java-17-openjdk
+export ANDROID_NDK_ROOT=/opt/android-ndk
 
 # conda
 export PATH=/opt/miniconda3/bin:$PATH
 
 # misc
 export PATH=/usr/lib/jvm/java-21-openjdk/bin:$PATH
+export PATH=/home/ahmed/code/C/fs-dithering:$PATH
 
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
@@ -64,4 +66,4 @@ unset __conda_setup
 export PATH="$PATH:/home/ahmed/.lmstudio/bin"
 # End of LM Studio CLI section
 
-printf "It's %s\n" $(date "+%T") | cowsay
+# printf "It's %s\n" $(date "+%T") | cowsay
